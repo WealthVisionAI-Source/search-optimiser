@@ -24,7 +24,7 @@ Not all search queries are equal. "UK news today" returns evergreen content. "UK
 ## When to Use
 
 - Search results are consistently poor, stale, or low-quality
-- You want to improve daily briefing search quality
+- You want to improve recurring search tasks (news, research, data lookup)
 - You're building a repeatable search pattern library
 - You need to compare query formulations systematically
 
@@ -65,9 +65,9 @@ Repeat for next task
 ## Usage
 
 ```
-run search-optimiser on daily briefing queries
+run search-optimiser on recurring search queries
 benchmark my news search patterns
-optimise search quality for UK headlines
+optimise search quality for regional headlines
 compare these two search strategies
 ```
 
@@ -76,9 +76,9 @@ compare these two search strategies
 ## Example Benchmark Tasks
 
 The skill includes 10 canonical search tasks covering:
-1. Breaking UK news
+1. Breaking news (region-specific)
 2. AI/tech headlines
-3. Market data (FTSE)
+3. Market/financial data
 4. Weather lookup
 5. Company news
 6. Political developments
