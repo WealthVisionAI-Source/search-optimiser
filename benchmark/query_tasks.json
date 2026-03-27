@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sq_001",
+    "category": "news",
+    "topic": "Breaking news on major political developments",
+    "query_a": "political news today",
+    "query_b": "political news UK date_after:2026-03-23 site:bbc.co.uk OR site:reuters.com",
+    "expected_improvement": "B uses date filter for freshness, site operators for authoritative sources, and UK disambiguation",
+    "dimensions": ["relevance", "freshness", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_002",
+    "category": "technical",
+    "topic": "API documentation lookup for specific framework",
+    "query_a": "Python requests library authentication",
+    "query_b": "Python requests library authentication 2026 site:requests.readthedocs.io",
+    "expected_improvement": "B adds year to avoid stale docs, site operator targets official documentation",
+    "dimensions": ["relevance", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_003",
+    "category": "product",
+    "topic": "Consumer electronics price and feature comparison",
+    "query_a": "best laptop 2026",
+    "query_b": "laptop price comparison review 2026 site:techradar.com OR site:pcmag.com",
+    "expected_improvement": "B targets review sites, adds year, uses specificity operators for product research",
+    "dimensions": ["relevance", "freshness", "source_quality"]
+  },
+  {
+    "id": "sq_004",
+    "category": "people",
+    "topic": "Executive or company leadership research",
+    "query_a": "CEO tech company",
+    "query_b": "CEO founder site:linkedin.com OR site:crunchbase.com intitle:\"chief executive\"",
+    "expected_improvement": "B uses professional databases, title operator for precision, avoids generic results",
+    "dimensions": ["relevance", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_005",
+    "category": "howto",
+    "topic": "Step-by-step tutorial for technical task",
+    "query_a": "how to set up SSH key",
+    "query_b": "\"ssh-keygen\" tutorial Ubuntu 2026 site:digitalocean.com OR site:ubuntu.com",
+    "expected_improvement": "B uses exact command in quotes, targets tutorial sites, specifies OS and year",
+    "dimensions": ["relevance", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_006",
+    "category": "uk-news",
+    "topic": "UK-specific current events and politics",
+    "query_a": "UK parliament news",
+    "query_b": "Westminster parliament Britain news date_after:2026-03-23 site:theguardian.com OR site:telegraph.co.uk",
+    "expected_improvement": "B uses UK-specific terms (Westminster, Britain), date filter, major UK news sources",
+    "dimensions": ["relevance", "freshness", "source_quality"]
+  },
+  {
+    "id": "sq_007",
+    "category": "ai-research",
+    "topic": "Machine learning research papers and arXiv preprints",
+    "query_a": "transformer model research paper",
+    "query_b": "transformer architecture arXiv 2025..2026 site:arxiv.org \"attention mechanism\"",
+    "expected_improvement": "B targets arXiv specifically, uses year range, includes key technical phrase in quotes",
+    "dimensions": ["relevance", "freshness", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_008",
+    "category": "financial",
+    "topic": "Stock market data and financial metrics",
+    "query_a": "FTSE 100 stock price",
+    "query_b": "FTSE 100 index price LSE today site:ft.com OR site:bloomberg.com",
+    "expected_improvement": "B specifies exchange (LSE), uses financial sources, adds \"today\" for freshness",
+    "dimensions": ["relevance", "freshness", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_009",
+    "category": "health-science",
+    "topic": "Medical facts and scientific health information",
+    "query_a": "vitamin D deficiency symptoms",
+    "query_b": "vitamin D deficiency clinical symptoms site:nhs.uk OR site:mayoclinic.org OR site:pubmed.ncbi.nlm.nih.gov",
+    "expected_improvement": "B targets medical authorities (NHS, Mayo Clinic, PubMed), uses clinical terminology",
+    "dimensions": ["relevance", "source_quality", "specificity"]
+  },
+  {
+    "id": "sq_010",
+    "category": "local",
+    "topic": "Local weather and community events",
+    "query_a": "weather Haslemere events",
+    "query_b": "Haslemere Surrey weather forecast 7-day site:metoffice.gov.uk, \"Haslemere events\" March 2026",
+    "expected_improvement": "B specifies county for disambiguation, targets official weather service, quotes local events with month",
+    "dimensions": ["relevance", "freshness", "source_quality"]
+  }
+]
